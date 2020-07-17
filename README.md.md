@@ -22,3 +22,9 @@
 
 [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=tboox&repo=gbox)](https://github.com/tboox/gbox)
 [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=hack0z&repo=luject)](https://github.com/hack0z/luject)
+
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=hack0z&repo=byOpen)](https://github.com/hack0z/byOpen)
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=tboox&repo=dexbox)](https://github.com/tboox/dexbox)
+
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=xmake-io&repo=xmake-vscode)](https://github.com/xmake-io/xmake-vscode)
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=xmake-io&repo=xmake-repo)](https://github.com/xmake-io/xmake-repo)
